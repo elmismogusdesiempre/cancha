@@ -1,1 +1,12 @@
-{"rewrites":[{"source":"/marcador","destination":"/index.html"}]}
+{
+  "rewrites": [
+    { "source": "/marcador", "destination": "/index.html" },
+    { "source": "/marcador/:clubId/:canchaId", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
+}
